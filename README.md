@@ -3,7 +3,7 @@
 ### AI-Powered Emergency Blood Bank & Healthcare Resource Coordination Platform
 
 <p align="center">
-  <img src="./assets/banner.png" alt="LifeLink Banner" width="100%" />
+  <img src="./public/favicon.svg" alt="LifeLink Banner" width="100%" />
 </p>
 
 <p align="center">

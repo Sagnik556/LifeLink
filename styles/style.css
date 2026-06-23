@@ -1,0 +1,16 @@
+.navbar{
+    display: flex;
+    justify-content: center;
+
+}
+
+/* a img{
+    height: 16px
+    width: 16px
+    margin: 5px 90% 5px 90%
+
+} */
+.navbar > a:hover{
+    color: blue;
+    text-decoration: underline;
+}
