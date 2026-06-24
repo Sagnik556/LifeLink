@@ -7,7 +7,18 @@ app.get("/" , (req , res) => {
 
 app.get("/donor" , (req,res)=> {
     res.send("Blood Donor");
-})
+});
+
+app.get("/hospitals" , (req , res) => {
+    res.send("Hospitals near you");
+});
+
+app.get("/blood-banks" , (req , res) => {
+    res.send("Blood Banks near you");
+
+});
+
+
 
 app.listen(5000 , () => {
     
