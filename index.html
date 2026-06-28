@@ -5,39 +5,46 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>LifeLink</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
     <link rel="icon" type="image/svg+xml" href="./public/favicon.svg" />
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="./styles/style.css>
 </head>
 <body>
-    
-    <!-- <div class="navbar">
-        <a><img src="./public/favicon.svg" alt="/"></a>
-        <a>Home</a>
-        <a>Find Blood</a>
-        <a>Become Donor</a>
-        <a>Hospitals</a>
-        <a>Blood Banks</a>
-        <a>About</a> 
-        <a>Login/Register</a>
-    </div> -->
-    <nav class="navbar">
-  <div class="logo">
-    🩸 LifeLink
-  </div>
+        
 
-  <ul class="nav-links">
-    <li><a href="/">Home</a></li>
-    <li><a href="/">Features</a></li>
-    <li><a href="/">How It Works</a></li>
-    <li><a href="/">Find Blood</a></li>
-  </ul>
-
-  <div class="auth-buttons">
-    <button class="login-btn">Login</button>
-    <button class="register-btn">Register</button>
-  </div>
-</nav>
+  <nav class="navbar bg-dark border-bottom border-body" data-bs-theme="dark">
     
-    <script src = "app.js"></script>
+    <div class="container-fluid">
+    <a class="navbar-brand" href="#">🩸 LifeLink</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Donate Blood</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Request Blood</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Login</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+  </nav>
+    
+
+    
+  
+
+  
+  <script src = "app.js"></script>
 </body>
 </html>
